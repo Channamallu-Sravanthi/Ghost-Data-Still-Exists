@@ -1,0 +1,17 @@
+{
+  "mode": "local_evidence_rules",
+  "dataset_dir": "dataset",
+  "output_csv": "output.csv",
+  "audit_report_csv": "evaluation/run_audit.csv",
+  "external_model": {
+    "enabled": false,
+    "provider": null,
+    "model": null,
+    "api_key_env_var": null
+  },
+  "safety": {
+    "execute_deletions": false,
+    "trust_reported_status_as_proof": false,
+    "include_dataset_in_code_zip": false
+  }
+}
